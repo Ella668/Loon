@@ -8,3 +8,6 @@ DOMAIN-SUFFIX,dexscreener.com,Trading
 
 # Finviz 美股
 DOMAIN-SUFFIX,finviz.com,Trading
+
+# Openmarket
+DOMAIN-SUFFIX,openmarket.xyz,Trading
