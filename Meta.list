@@ -560,5 +560,6 @@ DOMAIN-SUFFIX,graph.instagram.com
 DOMAIN-SUFFIX,graph-fallback.instagram.com
 
 # Manus
-DOMAIN-SUFFIX,manus.im
+DOMAIN-SUFFIX,manus.im,cue
+DOMAIN-SUFFIX,cue.im,cue
 
