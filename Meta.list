@@ -558,3 +558,7 @@ DOMAIN-SUFFIX,facebookads.com
 DOMAIN-SUFFIX,pixel.facebook.com
 DOMAIN-SUFFIX,graph.instagram.com
 DOMAIN-SUFFIX,graph-fallback.instagram.com
+
+# Manus
+DOMAIN-SUFFIX,manus.im
+
