@@ -9,6 +9,7 @@ DOMAIN-SUFFIX,interactivebrokers.github.io,PROXY
 
 #  Schwab
 DOMAIN-SUFFIX,schwab.com,PROXY
+DOMAIN-SUFFIX,schwabcloud.com,PROXY
 DOMAIN-SUFFIX,schwabcdn.com,PROXY
 DOMAIN-SUFFIX,thinkorswim.com,PROXY
 DOMAIN-SUFFIX,tdameritrade.com,PROXY
